@@ -59,16 +59,6 @@ motto: "Automate the defense, harden the defaults."
 
 ---
 
-### `🏆` GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=necas21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
-
----
-
 ### `📊` Telemetry & Stats
 
 <p align="center">
@@ -81,7 +71,7 @@ motto: "Automate the defense, harden the defaults."
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=necas21&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=necas21&theme=tokyonight" alt="Contribution Activity Graph" />
 </p>
 
 <!-- Uncomment and update your links below to display the Connect With Me section
