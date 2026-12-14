@@ -34,7 +34,6 @@ focus:
 languages:
   - Python
   - Bash
-motto: "Hunt the threat, engineer the detection, test the defense."
 ```
 
 ---
