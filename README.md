@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:38bdae&height=180&section=header&text=Necas&fontSize=55&fontColor=70a5fd&animation=fadeIn&fontAlignY=38&desc=Security%20Engineer%20%7C%20Cloud%20%26%20DevSecOps&descAlignY=60&descSize=18&descColor=38bdae" width="100%" alt="Necas Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:38bdae&height=180&section=header&text=Necas&fontSize=55&fontColor=70a5fd&animation=fadeIn&fontAlignY=38&desc=Security%20Engineer%20%E2%80%A2%20Cloud%20%E2%80%A2%20DevSecOps&descAlignY=60&descSize=18" width="100%" alt="Necas Header Banner" />
 </p>
 
 <!-- Animated Typing Subtitle -->
