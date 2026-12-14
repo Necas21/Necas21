@@ -1,20 +1,20 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:38bdae&height=180&section=header&text=Necas&fontSize=55&fontColor=70a5fd&animation=fadeIn&fontAlignY=38&desc=Security%20Engineer%20%E2%80%A2%20Cloud%20%E2%80%A2%20DevSecOps&descAlignY=60&descSize=18" width="100%" alt="Necas Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:38bdae&height=180&section=header&text=Necas&fontSize=55&fontColor=70a5fd&animation=fadeIn&fontAlignY=38&desc=DFIR%20%E2%80%A2%20Detection%20Engineering%20%E2%80%A2%20CTI%20%E2%80%A2%20Red%20Teaming&descAlignY=60&descSize=17" width="100%" alt="Necas Header Banner" />
 </p>
 
 <!-- Animated Typing Subtitle -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+Security+Engineer;Securing+Cloud+%26+Kubernetes+at+Scale;Automating+Defense+with+Python+%26+Bash;Breaking+Things+to+Make+Them+Stronger" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%86%92+Security+Engineer;Digital+Forensics+%26+Incident+Response;Detection+Engineering+%26+Cyber+Threat+Intelligence;Red+Teaming+%E2%80%A2+Breaking+Things+to+Make+Them+Stronger" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Profile Views & Status Badges -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=necas21&label=PROFILE%20VIEWS&color=70a5fd&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/FOCUS-SECURITY%20ENGINEERING-38bdae?style=for-the-badge&logo=hackthebox&logoColor=0d1117" alt="Focus: Security Engineering" />
-  <img src="https://img.shields.io/badge/INFRA-CLOUD%20%26%20K8S-bf91f3?style=for-the-badge&logo=kubernetes&logoColor=0d1117" alt="Infra: Cloud & K8s" />
+  <img src="https://img.shields.io/badge/FOCUS-DFIR%20%26%20DETECTION-38bdae?style=for-the-badge&logo=hackthebox&logoColor=0d1117" alt="Focus: DFIR & Detection" />
+  <img src="https://img.shields.io/badge/OPS-CTI%20%26%20RED%20TEAMING-bf91f3?style=for-the-badge&logo=kalilinux&logoColor=0d1117" alt="Ops: CTI & Red Teaming" />
 </p>
 
 ---
@@ -26,14 +26,15 @@
 name: Necas
 role: Security Engineer
 focus:
-  - Cloud Security (AWS & GCP)
-  - Container & Kubernetes Hardening
-  - Security Automation & DevSecOps
-  - Linux Internals & Threat Detection
+  - Digital Forensics
+  - Incident Response
+  - Detection Engineering
+  - Cyber Threat Intelligence
+  - Red Teaming
 languages:
   - Python
   - Bash
-motto: "Automate the defense, harden the defaults."
+motto: "Hunt the threat, engineer the detection, test the defense."
 ```
 
 ---
@@ -50,7 +51,7 @@ motto: "Automate the defense, harden the defaults."
 
 | Category | Technologies |
 | :--- | :--- |
-| **Cloud Platforms** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![GCP](https://img.shields.io/badge/Google_Cloud-0d1117?style=flat-square&logo=googlecloud&logoColor=4285F4) |
+| **Platforms & Infrastructure** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![GCP](https://img.shields.io/badge/GCP-0d1117?style=flat-square&logo=googlecloud&logoColor=4285F4) |
 | **Containers & Orchestration** | ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?style=flat-square&logo=kubernetes&logoColor=326CE5) |
 | **Languages & Shell** | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![Bash](https://img.shields.io/badge/GNU_Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25) |
 | **OS & Version Control** | ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032) |
