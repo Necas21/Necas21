@@ -6,7 +6,7 @@
 <!-- Animated Typing Subtitle -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Lead+Security+Engineer;Detection+Engineering+%E2%80%A2+90%25%2B+MITRE+ATT%26CK+Coverage;Digital+Forensics%2C+Incident+Response+%26+Threat+Hunting;Cyber+Threat+Intelligence+%26+Red+Teaming" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+Lead+Security+Engineer;Detection+Engineering+%26+Security+Automation;Digital+Forensics%2C+Incident+Response+%26+Threat+Hunting;Cyber+Threat+Intelligence+%26+Red+Teaming" alt="Typing SVG" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@ environments:
 
 | Discipline | Focus & Impact |
 | :--- | :--- |
-| **Detection Engineering** | Architecting automated detection-as-code pipelines across Windows, Linux, and Kubernetes (`90%+` coverage across `200+` MITRE ATT&CK techniques), SIEM correlation rules, NIDS/NIPS signatures, and security canaries for early detection of credential theft, lateral movement, and recon. |
+| **Detection Engineering** | Architecting automated detection-as-code pipelines across Windows, Linux, and Kubernetes, SIEM correlation rules, NIDS/NIPS signatures, and security canaries for early detection of credential theft, lateral movement, and recon. |
 | **Digital Forensics & IR** | Leading end-to-end incident response from triage and root cause analysis to containment, eradication, and post-incident review — backed by host-level Windows/Linux forensics and deep PCAP / network traffic investigation. |
 | **Cyber Threat Intelligence** | Operationalizing multi-source CTI feeds into SOC workflows for proactive threat hunting, attack surface management, dark web & leaked credential monitoring, and brand/domain impersonation detection. |
 | **Red Teaming & Hardening** | Scoping and executing internal penetration tests and adversary simulations, driving vulnerability & bug bounty remediation, hardening Active Directory to CIS Benchmarks, and enforcing container supply chain integrity (SBOM, Cosign, Kyverno). |
